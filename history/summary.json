@@ -5,19 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "melder-annahme",
     "status": "up",
-    "uptime": "8.76%",
-    "uptimeDay": "8.76%",
-    "uptimeWeek": "8.76%",
-    "uptimeMonth": "8.76%",
-    "uptimeYear": "8.76%",
-    "time": 745,
-    "timeDay": 745,
-    "timeWeek": 745,
-    "timeMonth": 745,
-    "timeYear": 745,
-    "dailyMinutesDown": {
-      "2026-12-07": 4
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 678,
+    "timeDay": 678,
+    "timeWeek": 678,
+    "timeMonth": 678,
+    "timeYear": 678,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Verwaltung",
@@ -25,19 +23,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "verwaltung",
     "status": "up",
-    "uptime": "8.13%",
-    "uptimeDay": "8.13%",
-    "uptimeWeek": "8.13%",
-    "uptimeMonth": "8.13%",
-    "uptimeYear": "8.13%",
-    "time": 1172,
-    "timeDay": 1172,
-    "timeWeek": 1172,
-    "timeMonth": 1172,
-    "timeYear": 1172,
-    "dailyMinutesDown": {
-      "2026-12-07": 4
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 1191,
+    "timeDay": 1191,
+    "timeWeek": 1191,
+    "timeMonth": 1191,
+    "timeYear": 1191,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Demo",
@@ -45,19 +41,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "demo",
     "status": "up",
-    "uptime": "7.22%",
-    "uptimeDay": "7.22%",
-    "uptimeWeek": "7.22%",
-    "uptimeMonth": "7.22%",
-    "uptimeYear": "7.22%",
-    "time": 1087,
-    "timeDay": 1087,
-    "timeWeek": 1087,
-    "timeMonth": 1087,
-    "timeYear": 1087,
-    "dailyMinutesDown": {
-      "2026-12-07": 4
-    }
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 1198,
+    "timeDay": 1198,
+    "timeWeek": 1198,
+    "timeMonth": 1198,
+    "timeYear": 1198,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Webseite",
@@ -70,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 977,
-    "timeDay": 977,
-    "timeWeek": 977,
-    "timeMonth": 977,
-    "timeYear": 977,
+    "time": 929,
+    "timeDay": 929,
+    "timeWeek": 929,
+    "timeMonth": 929,
+    "timeYear": 929,
     "dailyMinutesDown": {}
   }
 ]
