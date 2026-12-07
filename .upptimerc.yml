@@ -26,13 +26,13 @@ sites:
     url: https://moinform.de
 
 status-website:
-  baseUrl: /status
+  cname: status.moinform.de
   name: MoinForm Status
   introTitle: "**MoinForm Status**"
   introMessage: Aktueller Zustand der Dienste von MoinForm und Glutlotse. Die Seite wird alle fünf Minuten von außen geprüft.
   navbar:
     - title: Status
-      href: /status
+      href: /
     - title: MoinForm
       href: https://moinform.de
 
