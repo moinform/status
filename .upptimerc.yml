@@ -28,6 +28,7 @@ sites:
 status-website:
   cname: status.moinform.de
   name: MoinForm Status
+  css: ".live-status article > div:nth-of-type(2){display:none} .live-status article{background-image:none !important} main dl dt:nth-of-type(2), main dl dd:nth-of-type(2){display:none} main section:has(canvas){display:none}"
   introTitle: "**MoinForm Status**"
   introMessage: Aktueller Zustand der Dienste von MoinForm und Glutlotse. Die Seite wird alle fünf Minuten von außen geprüft.
   navbar:
