@@ -35,3 +35,60 @@ status-website:
       href: /status
     - title: MoinForm
       href: https://moinform.de
+
+i18n:
+  activeIncidents: Aktuelle Störungen
+  allSystemsOperational: Alle Dienste laufen
+  incidentReport: "Bericht zur Störung #$NUMBER →"
+  activeIncidentSummary: Gemeldet am $DATE, $POSTS Beiträge
+  incidentTitle: Störung $NUMBER im Einzelnen
+  incidentDetails: Einzelheiten zur Störung
+  incidentFixed: Behoben
+  incidentOngoing: Dauert an
+  incidentOpenedAt: Gemeldet am
+  incidentClosedAt: Behoben am
+  incidentViewOnGitHub: Auf GitHub ansehen und abonnieren
+  incidentCommentSummary: Geschrieben am $DATE von $AUTHOR
+  incidentBack: ← Zurück zu allen Störungen
+  pastIncidents: Frühere Störungen
+  pastIncidentsResolved: Nach $MINUTES Minuten behoben, $POSTS Beiträge
+  liveStatus: Aktueller Zustand
+  overallUptime: "Verfügbarkeit: $UPTIME"
+  overallUptimeTitle: Verfügbarkeit
+  averageResponseTime: "Mittlere Antwortzeit: $TIME ms"
+  averageResponseTimeTitle: Mittlere Antwortzeit
+  sevelDayResponseTime: Antwortzeit der letzten 7 Tage
+  responseTimeMs: Antwortzeit (ms)
+  up: Erreichbar
+  down: Ausgefallen
+  degraded: Eingeschränkt
+  ms: ms
+  loading: Wird geladen
+  navGitHub: GitHub
+  footer: MoinForm · Statusseite mit [Upptime](https://upptime.js.org)
+  rateLimitExceededTitle: Zu viele Abrufe
+  rateLimitExceededIntro: Von diesem Anschluss wurden in der letzten Stunde zu viele Abrufe gezählt. Bitte später noch einmal versuchen.
+  rateLimitExceededWhatDoesErrorMean: Was bedeutet das?
+  rateLimitExceededErrorMeaning: Diese Seite holt ihre Daten über GitHub. GitHub erlaubt je Anschluss 60 Abrufe pro Stunde; diese sind verbraucht.
+  rateLimitExceededErrorHowCanFix: Was kann ich tun?
+  rateLimitExceededErrorFix: Nach einer Stunde funktioniert die Seite wieder.
+  errorTitle: Ein Fehler ist aufgetreten
+  errorIntro: Der aktuelle Zustand konnte nicht geladen werden.
+  errorText: Bitte in ein paar Augenblicken noch einmal versuchen.
+  errorHome: Zur Startseite
+  pastScheduledMaintenance: Frühere Wartungen
+  scheduledMaintenance: Geplante Wartung
+  scheduledMaintenanceSummaryStarted: Begonnen am $DATE, Dauer $DURATION Minuten
+  scheduledMaintenanceSummaryStarts: Beginnt am $DATE, Dauer $DURATION Minuten
+  startedAt: Begonnen am
+  startsAt: Beginnt am
+  duration: Dauer
+  durationMin: $DURATION Minuten
+  incidentCompleted: Abgeschlossen
+  incidentScheduled: Geplant
+  duration24H: 24 Std.
+  duration7D: 7 Tage
+  duration30D: 30 Tage
+  duration1Y: 1 Jahr
+  durationAll: alles
+  locale: de-DE
